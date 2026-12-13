@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Passvyn: Secured Password Manager
 
 ## Table of Contents
@@ -129,3 +130,7 @@ Please ensure your code follows Python best practices and is properly formatted 
 
 This project is licensed under the GPLv2 License.
 ---------------------------
+=======
+# Password-manager
+Password manager
+>>>>>>> 2ced731829bb3ed006a41539f4a7ebf1079eb55c
