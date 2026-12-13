@@ -128,3 +128,4 @@ Please ensure your code follows Python best practices and is properly formatted 
 ## License
 
 This project is licensed under the GPLv2 License.
+---------------------------
